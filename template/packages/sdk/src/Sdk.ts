@@ -45,7 +45,7 @@ export class Sdk {
   private validateAndMergeConfig(config?: Partial<SdkConfig>): SdkConfig {
     const defaultConfig: SdkConfig = {
       endpoints: {
-        kong: 'https://kong.yearn.farm/api/gql',
+        kong: 'https://kong.yearn.fi/api/gql',
         yDaemon: 'https://ydaemon.yearn.fi',
       },
       defaultCacheOptions: {
